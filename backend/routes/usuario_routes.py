@@ -116,5 +116,8 @@ def delete_usuario(id):
     if not app_instance.get_user(id):
         return jsonify({'error': 'Usuario no encontrado'}), 404
 
-    app_instance.delete_user(id)
+    try:
+        app_instance.delete_user(id)
+    except Exception:
+        return jsonify({'error': 'No se puede eliminar: tiene reservas asociadas'}), 409
     return '', 204

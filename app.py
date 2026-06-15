@@ -7,6 +7,7 @@ from backend.entities.base import engine, Base
 from backend.entities.usuario_entity import UsuarioEntity      # noqa: F401
 from backend.entities.alojamiento_entity import AlojamientoEntity  # noqa: F401
 from backend.entities.reserva_entity import ReservaEntity      # noqa: F401
+from backend.entities.session_entity import SessionEntity      # noqa: F401
 
 from backend.reservas_app import ReservasApp
 

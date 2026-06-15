@@ -36,7 +36,7 @@
             const container = document.getElementById('reservas-list');
 
             if (!res.ok || res.data.length === 0) {
-                container.innerHTML = '<p>No tienes reservas todavía. <a href="/alojamientos.html">Buscar alojamientos</a></p>';
+                container.innerHTML = '<p>No tienes reservas todavía. <a href="' + BASE_PATH + '/alojamientos.html">Buscar alojamientos</a></p>';
                 return;
             }
 
